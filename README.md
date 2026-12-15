@@ -126,7 +126,7 @@ Every ping and call-out has its own mark, and the number of team mates who repli
 
 The game's map pictures are made for a small corner of the screen, so they go soft once the map is enlarged. The HD maps pack is a second, optional file: the game's 93 map pictures (70 maps and their variants) redrawn at 2048 x 2048 by an AI upscaler, shown only while the map is enlarged with Ctrl. The small map in the corner keeps the game's own picture.
 
-- About 77 MB, all pictures and no code. The installer puts it in for you unless you untick it.
+- About 82 MB, all pictures and no code. The installer downloads it from this page and puts it in for you, unless you untick it.
 - Without it, the enlarged map uses the game's own picture, and everything else works the same.
 - The pictures are Wargaming's own maps, only upscaled.
 
@@ -192,7 +192,7 @@ And it stays readable at the game's smallest minimap size:
 1. Close the game.
 2. Download [`NextGenMinimap-0.10.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/NextGenMinimap-0.10.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
-4. The HD maps tick box is on by default. Untick it to leave the HD maps out (the installer is large because it carries them).
+4. The HD maps tick box is on by default. Ticked, the installer downloads the pack (about 82 MB) from this page and checks it is exactly the file published here before putting it in. Untick it and nothing is downloaded.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
 
@@ -205,7 +205,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
 4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
 5. Delete any older `vaguedustin.nextgenminimap_*` file from that folder, so two versions don't load together.
-6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (77 MB) and copy it into the same folder.
+6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
 7. Start the game.
 
 ```
