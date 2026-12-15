@@ -8,6 +8,7 @@
 
 <a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/NextGenMinimap-0.10.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/vaguedustin.nextgenminimap_0.10.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod"><img src="art/badges/download-hdmaps.svg" alt="Download the optional HD maps pack"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
 Version 0.10.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
@@ -121,6 +122,14 @@ Every ping and call-out has its own mark, and the number of team mates who repli
 
 <img src="art/cursor.jpg" alt="The enlarged map with the cursor over it, showing the distance from your tank." width="100%">
 
+### HD maps (optional)
+
+The game's map pictures are made for a small corner of the screen, so they go soft once the map is enlarged. The HD maps pack is a second, optional file: the game's 93 map pictures (70 maps and their variants) redrawn at 2048 x 2048 by an AI upscaler, shown only while the map is enlarged with Ctrl. The small map in the corner keeps the game's own picture.
+
+- About 77 MB, all pictures and no code. The installer puts it in for you unless you untick it.
+- Without it, the enlarged map uses the game's own picture, and everything else works the same.
+- The pictures are Wargaming's own maps, only upscaled.
+
 ---
 
 ## Settings
@@ -183,6 +192,7 @@ And it stays readable at the game's smallest minimap size:
 1. Close the game.
 2. Download [`NextGenMinimap-0.10.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/NextGenMinimap-0.10.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
+4. The HD maps tick box is on by default. Untick it to leave the HD maps out (the installer is large because it carries them).
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
 
@@ -195,13 +205,15 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
 4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
 5. Delete any older `vaguedustin.nextgenminimap_*` file from that folder, so two versions don't load together.
-6. Start the game.
+6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.10.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (77 MB) and copy it into the same folder.
+7. Start the game.
 
 ```
 World of Tanks\na\
   mods\
     2.4.2.1\
       vaguedustin.nextgenminimap_0.10.0.wotmod
+      vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod   (optional)
 ```
 
 > [!IMPORTANT]
@@ -211,7 +223,7 @@ World of Tanks\na\
 
 Aslain's Mod Manager does a clean install by default: every time you update or change your mods, it empties the `mods` folder first, which removes any mod it didn't install itself, this one included. The installer already handles this by copying the mod into `Aslain_custom_mods`.
 
-For a manual install, copy the same `.wotmod` file into `Aslain_custom_mods\mods\version\` in your game folder as well (the folder is really named `version`). The manager puts everything in that folder back at the end of each install.
+For a manual install, copy the same `.wotmod` file (and the HD maps file, if you use it) into `Aslain_custom_mods\mods\version\` in your game folder as well (the folder is really named `version`). The manager puts everything in that folder back at the end of each install.
 
 ### Updates
 
@@ -219,7 +231,7 @@ Once per game session, in the garage, the mod reads one small file from this pag
 
 ### Uninstall
 
-Run the installer again and press Uninstall, or delete the `vaguedustin.nextgenminimap_*.wotmod` file from `mods\<version>\` (and from `Aslain_custom_mods\mods\version\` if it is there). The game's own minimap comes straight back. Nothing else was changed.
+Run the installer again and press Uninstall, which removes the HD maps too, or delete the `vaguedustin.nextgenminimap_*.wotmod` and `vaguedustin.nextgenminimap.hdmaps_*.wotmod` files from `mods\<version>\` (and from `Aslain_custom_mods\mods\version\` if they are there). The game's own minimap comes straight back. Nothing else was changed.
 
 ---
 
@@ -278,6 +290,9 @@ Ctrl still frees the cursor as it always does; the map only grows while you hold
 **The front lines say my team is ahead, but we lost that flank.**
 They read the health on the map and each team's total, which is a good guide but not a prophecy. Switch them off in the Mod Menu or with the quick buttons if you would rather not have them.
 
+**The enlarged map looks soft.**
+Install the [HD maps](#hd-maps-optional). Maps added to the game after the pack was made fall back to the game's own picture until the pack is updated.
+
 **It disappeared after I updated my mods.**
 Aslain's Mod Manager empties the `mods` folder on every install. See [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
 
@@ -290,6 +305,7 @@ The Enabled switch at the top of the NextGen Minimap page in the Mod Menu.
 
 - NextGen Minimap is © VagueDustin. **All rights reserved**: no redistribution or reuse without permission.
 - Tank names are set in Saira Condensed, Saira Extra Condensed or Fira Sans Extra Condensed, under the SIL Open Font License. The licence texts are packed in the mod beside the fonts.
+- The map pictures in the optional HD maps pack are Wargaming's, upscaled. The rest of the mod and every picture on this page are my own work.
 - *World of Tanks* is a trademark of Wargaming. This is an unofficial fan mod, not made, endorsed or supported by Wargaming.
 - Also from me: [NextGen Battle Tracker](https://github.com/VagueDustin/wot-nextgen-battle-tracker), my animated team health panel, [NextGen Reticle](https://github.com/VagueDustin/wot-nextgen-reticle), my crosshair mod, and [Hollow Bell](https://github.com/VagueDustin/wot-hollow-bell) and [Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit), two crew voices that react to your battle.
 
