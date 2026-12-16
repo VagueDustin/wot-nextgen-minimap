@@ -6,14 +6,14 @@
 
 **A modern battle minimap that shows you the whole fight at a glance: clean marks with names and health, where the enemy was last seen, live front lines where the teams meet, and motion that tells you what just happened without reading a thing.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.11.0/NextGenMinimap-0.11.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.11.0/vaguedustin.nextgenminimap_0.11.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.11.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod"><img src="art/badges/download-hdmaps.svg" alt="Download the optional HD maps pack"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.12.0/NextGenMinimap-0.12.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.12.0/vaguedustin.nextgenminimap_0.12.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.12.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod"><img src="art/badges/download-hdmaps.svg" alt="Download the optional HD maps pack"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 0.11.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
+Version 0.12.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
 
-0.11.0 is still an early version. Found a problem? Tell me.
+0.12.0 is still an early version. Found a problem? Tell me.
 
 </div>
 
@@ -37,6 +37,12 @@ NextGen Minimap takes its place. It is built on the game's modern HTML interface
 <td width="50%"><img src="art/alt.jpg" alt="Alt held: the grid with its square names, and every tank's name and tier." width="100%"></td>
 </tr>
 </table>
+
+## New in 0.12.0
+
+- **The game's own team colours.** Green and red are now exactly the shades the game itself uses, and purple for the enemy with the game's colour-blind setting.
+- **Your own team colours.** Turn on "My own team colours" and pick any colour for your team and for the enemy. Icons, names, health bars, front lines and the kill feed all take them.
+- **Grid always on**, if you would rather not hold Alt for it.
 
 ## New in 0.11.0
 
@@ -157,6 +163,7 @@ A page in Aslain's Mod Menu, under NextGen Minimap. Every setting has a picture 
 | Destroyed tanks | on | The crosses. Off: the blast still plays, then nothing is left behind. |
 | Health bars under icons | on | Off: the game's own "HP on the minimap" setting decides. |
 | My trail | on | The fading line behind your tank. |
+| My own team colours | off | Your own colour for your team and for the enemy, from two colour pickers. Off: the game's colours. |
 | Class colour | off | Adds the class colour on a dot at the icon's corner or on the health bar. Icons stay in team colour. |
 | Font for tank names | Saira Condensed | Saira Extra Condensed, Fira Sans Extra Condensed, or one of the game's four. |
 | Map picture brightness | 72% | 30% to 100%. |
@@ -169,6 +176,7 @@ A page in Aslain's Mod Menu, under NextGen Minimap. Every setting has a picture 
 | Enlarge the map with Ctrl | on | |
 | Names and tiers on the enlarged map | on | Off: the enlarged map shows what the small one does. |
 | Quick buttons beside the enlarged map | on | |
+| Grid always on | off | The grid and its square names without holding Alt. |
 | Opening animation | on | The map draws itself in when the battle loads. |
 | Record replays (for tuning) | off | While you watch a replay, saves what the minimap is told to `mods/nextgenminimap_rec` in the game folder, a few MB per battle. Nothing is recorded in a live battle. I use it to tune the front lines. |
 
@@ -176,7 +184,11 @@ The map's size and transparency, which circles show, tank names and artillery hi
 
 ### Colours
 
-Icons are always in your team's and the enemy's colour. With the game's colour-blind setting on, the enemy turns purple here as well.
+Icons are always in your team's and the enemy's colour, in the game's own green and red. With the game's colour-blind setting on, the enemy turns purple here as well.
+
+Prefer other colours? Turn on "My own team colours" and pick one for your team and one for the enemy. They are used everywhere on the map and in the kill feed, also over the colour-blind setting. Platoon mates stay gold.
+
+<img src="art/owncolours.jpg" width="400" alt="The minimap with my own team colours: my team blue, the enemy orange.">
 
 <table>
 <tr>
@@ -204,7 +216,7 @@ And it stays readable at the game's smallest minimap size:
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenMinimap-0.11.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.11.0/NextGenMinimap-0.11.0-Setup.exe) and run it.
+2. Download [`NextGenMinimap-0.12.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.12.0/NextGenMinimap-0.12.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 4. The HD maps tick box is on by default. Ticked, the installer downloads the pack (about 82 MB) from this page and checks it is exactly the file published here before putting it in. Untick it and nothing is downloaded.
 
@@ -213,20 +225,20 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenminimap_0.11.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.11.0/vaguedustin.nextgenminimap_0.11.0.wotmod).
+2. Download [`vaguedustin.nextgenminimap_0.12.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.12.0/vaguedustin.nextgenminimap_0.12.0.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
 4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
 5. Delete any older `vaguedustin.nextgenminimap_*` file from that folder, so two versions don't load together.
-6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.11.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
+6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.12.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
 7. Start the game.
 
 ```
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.nextgenminimap_0.11.0.wotmod
+      vaguedustin.nextgenminimap_0.12.0.wotmod
       vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod   (optional)
 ```
 
@@ -280,12 +292,12 @@ It replaces no game files, and it never writes to your saved game settings.
 - **Mod Menu:** optional for the map, needed for the settings page. Aslain's Mod Menu is the one I build for.
 - **Needs nothing else.** No other mod or library has to be installed.
 
-## What to expect from 0.11.0
+## What to expect from 0.12.0
 
 This is an early version, and I would rather say so than have you find out.
 
 - **Seen working in the game, in my test versions:** the map itself in place of the game's own, the tank marks and their sizes, your own tank with its turret, the bases, the spotted bar, enlarging with Ctrl, and the front lines in replays.
-- **Built and covered by my offline tests, but not yet watched in a real battle:** the kill feed and the other battle messages (new in 0.11.0), everything listed under [New in 0.10.0](#new-in-0100), the settings page with its pictures and preview, the quick buttons, and the update notice.
+- **Built and covered by my offline tests, but not yet watched in a real battle:** the team colour settings and the always-on grid (new in 0.12.0), the kill feed and the other battle messages (new in 0.11.0), everything listed under [New in 0.10.0](#new-in-0100), the settings page with its pictures and preview, the quick buttons, and the update notice.
 - **Combat zones**: the coloured zones in some pictures here (BRAWL, AMBUSH) are drawn when the game marks them, which I have not yet seen happen in a battle.
 - **Not in it yet:** the artillery aim marker on the map, and anything for Frontline, Onslaught or event modes.
 
