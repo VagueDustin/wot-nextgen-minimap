@@ -233,7 +233,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
-4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
+4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.1`. If that folder isn't there, create it.
 5. Delete any older `vaguedustin.nextgenminimap_*` file from that folder, so two versions don't load together.
 6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v0.12.1/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
 7. Start the game.
@@ -310,7 +310,7 @@ The pictures on this page are drawn by the mod's own code from a made-up battle,
 ## FAQ
 
 **I still see the game's own minimap.**
-Either the battle type has a map of its own (see [When it steps aside](#when-it-steps-aside)), or the file isn't in the folder the running game reads. Check that it's in the highest `mods\<version>\` folder of the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
+Either the battle type has a map of its own (see [When it steps aside](#when-it-steps-aside)), or the file isn't in the folder the running game reads. Check that it's in the `mods\<version>\` folder that matches the version in `version.xml`, in the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
 
 **How do I make the map bigger or smaller?**
 The same way as the game's own: its minimap size keys and setting. The enlarged (Ctrl) map has its own size slider in the Mod Menu.
