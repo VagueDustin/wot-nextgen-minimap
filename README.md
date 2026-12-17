@@ -6,12 +6,12 @@
 
 **A modern battle minimap that shows you the whole fight at a glance: clean marks with names and health, where the enemy was last seen, live front lines where the teams meet, and motion that tells you what just happened without reading a thing.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.0/NextGenMinimap-1.0.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.0/vaguedustin.nextgenminimap_1.0.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod"><img src="art/badges/download-hdmaps.svg" alt="Download the optional HD maps pack"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/NextGenMinimap-1.0.1-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap_1.0.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod"><img src="art/badges/download-hdmaps.svg" alt="Download the optional HD maps pack"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.0.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
+Version 1.0.1 · World of Tanks 2.4.2.2 · settings in Aslain's Mod Menu · free
 
 Found a problem? Tell me.
 
@@ -40,6 +40,7 @@ NextGen Minimap takes its place. It is built on the game's modern HTML interface
 
 ## New in 1.0
 
+- **1.0.1:** updated for World of Tanks 2.4.2.2.
 - **A redesigned kill feed.** The killer's tank and player on the left, the destroyed tank and its player on the right, each half in its team's colour. Text is larger and fits itself: short names stay big, long ones shrink just enough, and on a very small map the player's name makes room for the tank's.
 - **No more double messages.** The game's own kill messages no longer show through behind the enlarged map.
 - **The spotted bar** moved to the left side of the map. It starts full and runs down from the top.
@@ -269,7 +270,7 @@ And it stays readable at the game's smallest minimap size:
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenMinimap-1.0.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.0/NextGenMinimap-1.0.0-Setup.exe) and run it.
+2. Download [`NextGenMinimap-1.0.1-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/NextGenMinimap-1.0.1-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 4. The HD maps tick box is on by default. Ticked, the installer downloads the pack (about 82 MB) from this page and checks it is exactly the file published here before putting it in. Untick it and nothing is downloaded.
 
@@ -278,20 +279,20 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenminimap_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.0/vaguedustin.nextgenminimap_1.0.0.wotmod).
+2. Download [`vaguedustin.nextgenminimap_1.0.1.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap_1.0.1.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
-4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.1`. If that folder isn't there, create it.
+4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.2\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.2`. If that folder isn't there, create it.
 5. Delete any older `vaguedustin.nextgenminimap_*` file from that folder, so two versions don't load together.
-6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.0/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
+6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
 7. Start the game.
 
 ```
 World of Tanks\na\
   mods\
-    2.4.2.1\
-      vaguedustin.nextgenminimap_1.0.0.wotmod
+    2.4.2.2\
+      vaguedustin.nextgenminimap_1.0.1.wotmod
       vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod   (optional)
 ```
 
@@ -340,7 +341,7 @@ It replaces no game files, and it never writes to your saved game settings.
 
 ## Compatibility
 
-- **Game version:** World of Tanks 2.4.2.1 (NA client tested). Other regions and Lesta are not tested.
+- **Game version:** World of Tanks 2.4.2.2 (NA client tested). Other regions and Lesta are not tested.
 - **Other minimap mods** (XVM's minimap, or any mod that replaces or adds to the minimap): switch them off or remove them first. I have not tested it alongside one.
 - **Mod Menu:** optional for the map, needed for the settings page. Aslain's Mod Menu is the one I build for.
 - **Needs nothing else.** No other mod or library has to be installed.
