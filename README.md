@@ -192,7 +192,7 @@ The game's map pictures are made for a small corner of the screen, so they go so
 
 ## Settings
 
-A page in Aslain's Mod Menu, under NextGen Minimap. Every setting has a picture in its information bubble, and a preview at the top of the page shows what you just changed. Everything but the main switch applies at once, also in the middle of a battle. Without a Mod Menu the mod still works, with the defaults below.
+A page in [Aslain's Mod Menu](https://github.com/Aslain/modmenu/releases/latest), under NextGen Minimap. Every setting has a picture in its information bubble, and a preview at the top of the page shows what you just changed. Everything but the main switch applies at once, also in the middle of a battle. Without a Mod Menu the mod still works, with the defaults below.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
@@ -343,7 +343,7 @@ It replaces no game files, and it never writes to your saved game settings.
 
 - **Game version:** World of Tanks 2.4.2.2 (NA client tested). Other regions and Lesta are not tested.
 - **Other minimap mods** (XVM's minimap, or any mod that replaces or adds to the minimap): switch them off or remove them first. I have not tested it alongside one.
-- **Mod Menu:** optional for the map, needed for the settings page. Aslain's Mod Menu is the one I build for.
+- **Mod Menu:** optional for the map, needed for the settings page. Aslain's Mod Menu is the one I build for. You do not need Aslain's modpack for it: [download the menu](https://github.com/Aslain/modmenu/releases/latest) and the [OpenWG Gameface](https://gitlab.com/openwg/wot.gameface/-/releases) loader it runs on, and put both `.wotmod` files in your `mods/<game version>` folder. If you use his modpack, you may already have both.
 - **Needs nothing else.** No other mod or library has to be installed.
 
 ## Tested
