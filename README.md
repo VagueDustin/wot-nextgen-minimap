@@ -6,12 +6,12 @@
 
 **A modern battle minimap that shows you the whole fight at a glance: clean marks with names and health, where the enemy was last seen, live front lines where the teams meet, and motion that tells you what just happened without reading a thing.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/NextGenMinimap-1.0.1-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap_1.0.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod"><img src="art/badges/download-hdmaps.svg" alt="Download the optional HD maps pack"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.2/NextGenMinimap-1.0.2-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.2/vaguedustin.nextgenminimap_1.0.2.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.2/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod"><img src="art/badges/download-hdmaps.svg" alt="Download the optional HD maps pack"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-minimap/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.0.1 · World of Tanks 2.4.2.2 · settings in Aslain's Mod Menu · free
+Version 1.0.2 · World of Tanks 2.4.2.2 · settings in Aslain's Mod Menu · free
 
 Found a problem? Tell me.
 
@@ -40,6 +40,7 @@ NextGen Minimap takes its place. It is built on the game's modern HTML interface
 
 ## New in 1.0
 
+- **1.0.2:** fixes the map taking the keyboard, which could stop Enter from opening chat and leave you stuck in the Esc menu. The Esc menu now covers the map, which no longer enlarges behind menus. The enlarge key is now tilde (~) by default. If you already had the mod, your key stays as it was.
 - **1.0.1:** updated for World of Tanks 2.4.2.2.
 - **A redesigned kill feed.** The killer's tank and player on the left, the destroyed tank and its player on the right, each half in its team's colour. Text is larger and fits itself: short names stay big, long ones shrink just enough, and on a very small map the player's name makes room for the tank's.
 - **No more double messages.** The game's own kill messages no longer show through behind the enlarged map.
@@ -49,7 +50,7 @@ NextGen Minimap takes its place. It is built on the game's modern HTML interface
 - **A camera cone that keeps up.** It now follows your camera frame by frame.
 - **Combat zones in the game's own sand gold**, instead of a blue that was hard to see, with a colour picker and a strength slider.
 - **Easier to read.** Darker shadows behind names and icons, stronger team colours, larger range labels and last seen times, and tiers right beside the names. The front line is now a wide band of red and green.
-- **Pick your enlarge key**, and whether you hold it or press it. Ctrl is still the default.
+- **Pick your enlarge key**, and whether you hold it or press it.
 - **Many more settings**: front line detail, whose names show, how long destroyed tanks stay, trail length, range circle strength, kill feed length and time, which quick buttons appear, and a calmer map without the big animations.
 - **Fonts.** Names are now set in DIN Compressed, one of the game's own fonts. The three extra fonts I used to bundle never loaded in the game's browser, so they are gone. If you had picked a font, pick it again.
 
@@ -174,9 +175,9 @@ Every ping and call-out has its own mark, and the number of team mates who repli
 
 <img src="art/alt.gif" alt="Alt pressed and released: the grid and the names sweep in, then fade out." width="100%">
 
-**Hold Ctrl** and the map grows to the middle of the screen, every tank named with its tier. Click it to ping, as on the small map. Rather use another key, or press once instead of holding? Both are in the settings; with another key you can keep aiming while the map is large. Quick buttons beside it switch front lines, destroyed tanks, last seen positions, health bars and your trail on or off without leaving the battle, and a read-out at the cursor gives its distance from your tank.
+**Hold tilde (~)** and the map grows to the middle of the screen, every tank named with its tier. Hold Ctrl as well to bring out the cursor and click it to ping, as on the small map. Rather use another key, or press once instead of holding? Both are in the settings; without Ctrl held you can keep aiming while the map is large. Quick buttons beside it switch front lines, destroyed tanks, last seen positions, health bars and your trail on or off without leaving the battle, and a read-out at the cursor gives its distance from your tank.
 
-<img src="art/zoom.gif" alt="Ctrl held: the map grows from the corner to the middle of the screen with names and tiers, then goes back when Ctrl is released." width="100%">
+<img src="art/zoom.gif" alt="The enlarge key held: the map grows from the corner to the middle of the screen with names and tiers, then goes back when the key is released." width="100%">
 
 <img src="art/cursor.jpg" alt="The enlarged map with the cursor over it, showing the distance from your tank." width="100%">
 
@@ -224,7 +225,7 @@ A page in [Aslain's Mod Menu](https://github.com/Aslain/modmenu/releases/latest)
 | Time a message stays | 8 seconds | 4 to 20 seconds. |
 | Most messages at once | 5 | 1 to 8. |
 | Enlarge the map with a key | on | |
-| Enlarge key | Ctrl | Any key, or keys together. |
+| Enlarge key | Tilde (~) | Any key, or keys together. |
 | How the key works | hold | Or press once to enlarge, again to shrink. |
 | Names and tiers on the enlarged map | on | Off: the enlarged map shows what the small one does. |
 | Grid square and distance at the cursor | on | The read-out on the enlarged map. |
@@ -270,7 +271,7 @@ And it stays readable at the game's smallest minimap size:
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenMinimap-1.0.1-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/NextGenMinimap-1.0.1-Setup.exe) and run it.
+2. Download [`NextGenMinimap-1.0.2-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.2/NextGenMinimap-1.0.2-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 4. The HD maps tick box is on by default. Ticked, the installer downloads the pack (about 82 MB) from this page and checks it is exactly the file published here before putting it in. Untick it and nothing is downloaded.
 
@@ -279,20 +280,20 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenminimap_1.0.1.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap_1.0.1.wotmod).
+2. Download [`vaguedustin.nextgenminimap_1.0.2.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.2/vaguedustin.nextgenminimap_1.0.2.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
 4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.2\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.2`. If that folder isn't there, create it.
 5. Delete any older `vaguedustin.nextgenminimap_*` file from that folder, so two versions don't load together.
-6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.1/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
+6. Optional: download [`vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-minimap/releases/download/v1.0.2/vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod) (82 MB) and copy it into the same folder.
 7. Start the game.
 
 ```
 World of Tanks\na\
   mods\
     2.4.2.2\
-      vaguedustin.nextgenminimap_1.0.1.wotmod
+      vaguedustin.nextgenminimap_1.0.2.wotmod
       vaguedustin.nextgenminimap.hdmaps_1.0.0.wotmod   (optional)
 ```
 
@@ -349,7 +350,7 @@ It replaces no game files, and it never writes to your saved game settings.
 ## Tested
 
 - **Played in live battles** on the NA client before release, with a clean game log.
-- **Covered by my offline tests, not yet seen in a battle of mine:** the artillery aim marker, and an enlarge key set to "press" or to something other than Ctrl. Tell me if either misbehaves.
+- **Covered by my offline tests, not yet seen in a battle of mine:** the artillery aim marker, an enlarge key set to "press", and the 1.0.2 keyboard fix. Tell me if either misbehaves.
 - **Not in it yet:** anything for Frontline, Onslaught, Strongholds or event modes, where the game's own map stays.
 
 The pictures on this page come from my own replays, on the game's real maps. Other players' names are made up, and a few marks a replay doesn't keep (the spotted bar, the pings, the gun limits, the aim marker) were added to show them.
@@ -362,7 +363,7 @@ Either the battle type has a map of its own (see [When it steps aside](#when-it-
 **How do I make the map bigger or smaller?**
 The same way as the game's own: its minimap size keys and setting. The enlarged map has its own size slider in the Mod Menu.
 
-**I don't want the map to grow when I hold Ctrl.**
+**I don't want the map to grow when I hold a key.**
 Pick another enlarge key in the Mod Menu, or switch off "Enlarge the map with a key" to keep it in its corner.
 
 **The front lines say my team is ahead, but we lost that flank.**
